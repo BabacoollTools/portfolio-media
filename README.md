@@ -1,15 +1,16 @@
 # portfolio-media
 
-Public hosting for the portfolio's **approved** short videos and the pipeline's reusable media, as GitHub
-Release assets. Public on purpose: Metricool needs a public URL to publish a video. Nothing private here.
+Public hosting for the portfolio's **approved** short videos. Public on purpose: Metricool needs a public
+URL to publish a video. Nothing private here: only videos Michael approved for publication.
 
 Managed by agents from `BabacoollTools/venture-studio` (`video/`, `marketing/video-pipeline.md`).
-Do not commit files: everything lives in releases.
+Files are committed as plain files (agent sessions cannot create GitHub releases):
 
-| Release tag | Assets |
+| Path | Content |
 | --- | --- |
-| `footage` | Product footage reused across videos (`<product>--<file>.mp4`) |
-| `voice` | ElevenLabs voiceovers cached by content hash (`<hash>.mp3`, `<hash>.json` timings) |
-| `<video id>` | The approved render of one video (`<render hash>.mp4`, `-cover.jpg`) |
+| `<product>/<nnn>-<slug>.mp4` | Approved 9:16 render of one video (id = `<product>-<nnn>-<slug>` in venture-studio) |
+| `<product>/<nnn>-<slug>-cover.jpg` | Its cover image |
 
-URL pattern: `https://github.com/BabacoollTools/portfolio-media/releases/download/<tag>/<asset>`.
+URL pattern: `https://raw.githubusercontent.com/BabacoollTools/portfolio-media/main/<path>`.
+Never commit drafts, voice files, footage or anything above 100 MB. A re-approved render replaces the file
+(same path) in a new commit.
