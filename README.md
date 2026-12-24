@@ -14,3 +14,6 @@ Files are committed as plain files (agent sessions cannot create GitHub releases
 URL pattern: `https://raw.githubusercontent.com/BabacoollTools/portfolio-media/main/<path>`.
 Never commit drafts, voice files, footage or anything above 100 MB. A re-approved render replaces the file
 (same path) in a new commit.
+
+Every pull request here is reviewed by a second Claude before the merge, following `review.md` in
+`BabacoollTools/venture-studio`.
